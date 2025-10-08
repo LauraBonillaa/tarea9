@@ -1,0 +1,59 @@
+.app-container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.form-container {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.task-item {
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+.task-buttons button {
+  margin-right: 5px;
+  padding: 3px 8px;
+}
+
+.edit-button {
+  background: green;
+  color: white;
+  border: none;
+}
+
+.delete-button {
+  background: red;
+  color: white;
+  border: none;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 3px;
+  margin-bottom: 3px;
+  border: 1px solid #ccc;
+}
+
+.save-button {
+  background: green;
+  color: white;
+  border: none;
+}
+
+.cancel-button {
+  background: gray;
+  color: white;
+  border: none;
+}
